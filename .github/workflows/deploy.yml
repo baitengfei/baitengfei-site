@@ -12,40 +12,9 @@ jobs:
     steps:
     - uses: actions/checkout@v4
 
-    - name: Setup SSH key
+    - name: Trigger deploy webhook
       run: |
-        mkdir -p ~/.ssh
-        echo "${{ secrets.SSH_KEY }}" > ~/.ssh/deploy_key
-        chmod 600 ~/.ssh/deploy_key
-        echo "StrictHostKeyChecking no" >> ~/.ssh/config
-        ssh-keyscan -p 29522 -H ${{ secrets.HOST }} >> ~/.ssh/known_hosts 2>/dev/null || true
-
-    - name: Sync source to server
-      run: |
-        SSH="ssh -i ~/.ssh/deploy_key -p 29522 -o StrictHostKeyChecking=no"
-        TARGET="${{ secrets.USERNAME }}@${{ secrets.HOST }}:~/baitengfei"
-        rsync -az --delete \
-          --exclude='.git' \
-          --exclude='node_modules' \
-          --exclude='.next' \
-          -e "$SSH" ./ "$TARGET/"
-
-    - name: Build and restart on server
-      uses: appleboy/ssh-action@v1.0.3
-      with:
-        host: ${{ secrets.HOST }}
-        username: ${{ secrets.USERNAME }}
-        key: ${{ secrets.SSH_KEY }}
-        port: 29522
-        timeout: 300s
-        script: |
-          export NVM_DIR="$HOME/.nvm"
-          source "$NVM_DIR/nvm.sh"
-          nvm use 18
-          cd ~/baitengfei
-          npm install --omit=dev
-          npm run build
-          pm2 restart baitengfei || pm2 start npm --name "baitengfei" -- start
-          pm2 save
-          echo "✅ 部署完成"
-          pm2 status baitengfei
+        curl -f -X POST https://baitengfei.com/webhook/deploy \
+          -H "x-deploy-token: ${{ secrets.DEPLOY_WEBHOOK_SECRET }}" \
+          --max-time 30
+        echo "✅ Deploy triggered successfully"
