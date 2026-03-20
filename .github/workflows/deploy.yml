@@ -17,11 +17,11 @@ jobs:
         mkdir -p ~/.ssh
         echo "${{ secrets.SSH_KEY }}" > ~/.ssh/deploy_key
         chmod 600 ~/.ssh/deploy_key
-        ssh-keyscan -H ${{ secrets.HOST }} >> ~/.ssh/known_hosts
+        ssh-keyscan -p 29522 -H ${{ secrets.HOST }} >> ~/.ssh/known_hosts
 
     - name: Sync source to server
       run: |
-        SSH="ssh -i ~/.ssh/deploy_key -o StrictHostKeyChecking=no"
+        SSH="ssh -i ~/.ssh/deploy_key -p 29522 -o StrictHostKeyChecking=no"
         TARGET="${{ secrets.USERNAME }}@${{ secrets.HOST }}:~/baitengfei"
         rsync -az --delete \
           --exclude='.git' \
@@ -35,6 +35,7 @@ jobs:
         host: ${{ secrets.HOST }}
         username: ${{ secrets.USERNAME }}
         key: ${{ secrets.SSH_KEY }}
+        port: 29522
         timeout: 300s
         script: |
           export NVM_DIR="$HOME/.nvm"
