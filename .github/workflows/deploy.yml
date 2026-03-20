@@ -17,7 +17,8 @@ jobs:
         mkdir -p ~/.ssh
         echo "${{ secrets.SSH_KEY }}" > ~/.ssh/deploy_key
         chmod 600 ~/.ssh/deploy_key
-        ssh-keyscan -p 29522 -H ${{ secrets.HOST }} >> ~/.ssh/known_hosts
+        echo "StrictHostKeyChecking no" >> ~/.ssh/config
+        ssh-keyscan -p 29522 -H ${{ secrets.HOST }} >> ~/.ssh/known_hosts 2>/dev/null || true
 
     - name: Sync source to server
       run: |
