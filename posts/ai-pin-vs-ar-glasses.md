@@ -2,7 +2,7 @@
 title: AI 如果有实体，应该是什么形态？从 Humane 的 AI Pin 说起
 slug: ai-pin-vs-ar-glasses
 date: "2023-11-16"
-excerpt: AI Pin 不如 AirPods + iPhone 的组合
+excerpt: Humane 发布的 AI Pin 引发对 AI 硬件形态的思考：没有屏幕的可穿戴设备是否优于 AirPods+iPhone 组合？下一代 AI 终端或许是 AR 眼镜。
 tags:
     - ai
 ---
