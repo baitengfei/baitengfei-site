@@ -70,3 +70,12 @@ tags:
 没有说话，也没有按很多按键。
 
 无缝衔接，顺滑无比。
+
+
+---
+
+## 延伸阅读
+
+- [200元的智能音箱很好玩，2000元的 AI 就是智障](/blog/smart-speaker-200-vs-2000)
+- [距离语音交互技术的更大范围应用，还差点什么？](/blog/voice-interaction-whats-missing)
+- [Need A JARVIS](/blog/need-a-jarvis)

@@ -72,3 +72,12 @@ tags:
 「可以试试看」
 
 于是我们聚起了一个小圈子，一个热爱音乐、希望能更自如地遇见自己喜欢的歌的小圈子。
+
+
+---
+
+## 延伸阅读
+
+- [用智能音箱来听音乐应该是 Jing.FM 的模样](/blog/smart-speaker-music-jing-fm)
+- [不只是音乐闹钟，希望能有一个定时音乐播放器](/blog/music-alarm-clock-player)
+- [都想做智能音箱，谁来提供音箱里的内容？](/blog/smart-speaker-content-providers)

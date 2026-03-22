@@ -33,3 +33,12 @@ Ticwatch 内置支付宝付款功能是在2015年年底，那个时候大家基�
 你不带手机怎么打电话发微信啊？
 
 你轻抬起手腕上的手表缓缓地说，有它就够了。
+
+
+---
+
+## 延伸阅读
+
+- [尴尬的智能手表生态和迷途中的国产手表们](/blog/smart-watch-ecosystem-china)
+- [Android Wear 2.0 发布之后的几点感想](/blog/android-wear-2-thoughts)
+- [从智能手表的视角看 AR 眼镜](/blog/AR-glasses-should-learn-something-from-smart-watch)

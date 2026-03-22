@@ -35,3 +35,12 @@ tags:
 你觉得呢？2045年？三十年后？
 
 不要相信"笔者"的预言。
+
+
+---
+
+## 延伸阅读
+
+- [200元的智能音箱很好玩，2000元的 AI 就是智障](/blog/smart-speaker-200-vs-2000)
+- [距离语音交互技术的更大范围应用，还差点什么？](/blog/voice-interaction-whats-missing)
+- [AI Native 的硬件 AI 在哪了？听一期直播的几点感想](/blog/ai-native-hardware-thoughts)

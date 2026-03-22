@@ -36,3 +36,11 @@ iPhone 发布于 2007 年，到现在已经 16 年了，2014 年左右 VR/AR 兴
 回到标题，AI Pin 这个产品可能并不是很成熟，而且 AirPods + iPhone 的组合更适合我们当下的使用习惯，而且功能体验更好（如果苹果再有大模型能力加持的话）。
 
 但我们总会更进一步去想，下一个是什么。这个组合如果整合成一个产品，会不会就是 AR 眼镜，它是否是这个定位的终极形态？
+
+---
+
+## 延伸阅读
+
+- [从智能手表的视角看 AR 眼镜](/blog/AR-glasses-should-learn-something-from-smart-watch)
+- [AI Native 的硬件 AI 在哪了？听一期直播的几点感想](/blog/ai-native-hardware-thoughts)
+- [协作机械臂的潮水要退了，裸泳的要浮现了](/blog/how-cobots-compete-with-ai-and-embodied-intelligence)

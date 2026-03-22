@@ -55,3 +55,10 @@ tags:
 我的 app 就介绍完了，它叫「宝宝时刻」，正在 App Store 限时促销中，如有需求欢迎了解一下，也欢迎推荐给身边的宝爸宝妈。
 
 感谢～
+
+---
+
+## 延伸阅读
+
+- [没有完美的产品，一个容易被忽视的心魔](/blog/no-perfect-product-but-try)
+- [气氛都烘托到这儿了，小米汽车这把肯定成了](/blog/mi-car-definitely-will-be-a-success)

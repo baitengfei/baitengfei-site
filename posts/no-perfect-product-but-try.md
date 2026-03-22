@@ -54,3 +54,11 @@ AI Pin 出来了，Rabbit R1 也发布了。它们并没有被普遍认可，更
 没有完美的产品，好的产品是生长出来的，我们需要不断去打磨它甚至打破它再重新开始，让它越来越趋近完美。
 
 以上，自勉并送给同样在踌躇的伙伴们。
+
+---
+
+## 延伸阅读
+
+- [气氛都烘托到这儿了，小米汽车这把肯定成了](/blog/mi-car-definitely-will-be-a-success)
+- [【科技考古】个人电脑是如何普及的，为什么苹果公司扮演了重要的角色](/blog/how-pc-became-popular-why-apple-succeeded)
+- [小米最成功的产品是什么？我认为是手环](/blog/why-mi-ban-is-the-most-successful-product)

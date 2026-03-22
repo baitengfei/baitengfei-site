@@ -65,3 +65,12 @@ Semansa，这首歌听着不错，多来一些类似曲风的歌曲。
 而在一个新的宣称人工智能的平台上，就意味着我又要重新开始做这一切，所以我对智能音箱的期待则又减退一分。
 
 再次怀念 Jing.FM。
+
+
+---
+
+## 延伸阅读
+
+- [都想做智能音箱，谁来提供音箱里的内容？](/blog/smart-speaker-content-providers)
+- [无意间听到很喜欢的一首歌是什么样的感受？](/blog/music-unexpected-song)
+- [不只是音乐闹钟，希望能有一个定时音乐播放器](/blog/music-alarm-clock-player)

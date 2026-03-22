@@ -46,3 +46,11 @@ tags:
 当然最后也补充一下，人形机器人在一些特定场景还是有实际意义的，比如波世顿动力的机器人已经就业了，在拆弹、地震、核污染等危险场景代替人类去帮助人们勘查现场，这时人形或者其他仿生外形在各种地形的通过性可能会更好。
 
 但未必适合大多数场景，比如马斯克说的工厂里面，真的需要大量的人形机器人吗？
+
+---
+
+## 延伸阅读
+
+- [协作机械臂的潮水要退了，裸泳的要浮现了](/blog/how-cobots-compete-with-ai-and-embodied-intelligence)
+- [AI Native 的硬件 AI 在哪了？听一期直播的几点感想](/blog/ai-native-hardware-thoughts)
+- [当你想做陪伴机器人，却发现想到的点都被人试过了](/blog/companion-robot-ideas-already-tried)
