@@ -9,6 +9,7 @@ tags:
     - AI
 excerpt: 一次出差时想认真记录俯卧撑训练数据，找不到顺手的产品，于是我做了 LightMove。
 date: "2026-04-28"
+image: /LightMoveIcon.png
 ---
 
 前段时间出差在酒店，有一天晚上突发奇想，想开始认真地坚持做一段时间的俯卧撑。

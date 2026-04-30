@@ -23,7 +23,7 @@ export default function PostsList({ posts }: { posts: PostData[] }) {
   const postsToDisplay = filteredPosts.slice(startIndex, startIndex + POSTS_PER_PAGE);
 
   // 默认图片 URL
-  const defaultImage = '/BabyMomentsIcon.png'; // 使用现有的图片作为默认图片
+  const defaultImage = '/og-image.png';
 
   // 滚动到顶部的函数
   const scrollToTop = () => {
