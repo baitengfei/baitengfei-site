@@ -19,6 +19,9 @@
 | `HOST` | 服务器 IP 地址 | `123.456.789.0` |
 | `USERNAME` | 服务器用户名 | `root` 或 `ubuntu` |
 | `SSH_KEY` | SSH 私钥内容 | 完整的私钥文件内容 |
+| `SSH_PORT` | SSH 端口，可选 | `22` |
+| `DEPLOY_PATH` | 服务器上的项目路径，可选 | `/home/ubuntu/baitengfei` |
+| `PM2_APP_NAME` | PM2 应用名，可选 | `baitengfei` |
 
 ### 2. 服务器端配置
 
@@ -50,15 +53,13 @@ pm2 startup
 
 ### 3. 修改部署配置
 
-编辑 `.github/workflows/deploy.yml` 文件，更新以下内容：
+`.github/workflows/deploy.yml` 默认使用以下配置：
 
-```yaml
-# 修改服务器上的项目路径
-cd /path/to/your/website  # 改为实际路径，如: cd /home/ubuntu/baitengfei
+- `DEPLOY_PATH` 为空时使用 `$HOME/baitengfei`
+- `PM2_APP_NAME` 为空时使用 `baitengfei`
+- `SSH_PORT` 为空时使用 `22`
 
-# 修改 PM2 应用名称
-pm2 reload your-app-name  # 改为: pm2 reload baitengfei
-```
+如果服务器上的项目路径不是用户 home 目录下的 `baitengfei`，请在 GitHub Secrets 中设置 `DEPLOY_PATH`。
 
 ## 日常使用
 
@@ -118,15 +119,10 @@ git push origin main
 ## 部署流程说明
 
 1. **触发条件**: 推送到 `main` 分支
-2. **构建过程**: GitHub Actions 自动执行
-   - 检出代码
-   - 安装 Node.js 环境
-   - 安装依赖 (`npm ci`)
-   - 构建项目 (`npm run build`)
-3. **部署过程**: 通过 SSH 连接服务器
+2. **部署过程**: 通过 SSH 连接服务器
    - 拉取最新代码 (`git pull`)
-   - 安装依赖
-   - 重新构建
+   - 安装依赖 (`npm ci`)
+   - 重新构建 (`npm run build`)
    - 重启 PM2 进程
 
 ## 常见问题排查

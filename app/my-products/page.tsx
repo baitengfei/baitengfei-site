@@ -3,6 +3,8 @@ import PostsList from '../components/PostsList';
 import Breadcrumb from "../components/Breadcrumb";
 import { Metadata } from "next";
 
+export const dynamic = "force-dynamic";
+
 export const metadata: Metadata = {
   title: "我的产品",
   description: "白腾飞开发的软硬件产品，包括育儿应用「宝宝时刻」和密室逃脱游戏「逃脱智能的房子」。",

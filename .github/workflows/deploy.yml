@@ -5,16 +5,42 @@ on:
     branches: [ main ]
   workflow_dispatch:
 
+concurrency:
+  group: production-deploy
+  cancel-in-progress: true
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
 
     steps:
-    - uses: actions/checkout@v4
+      - name: Deploy over SSH
+        uses: appleboy/ssh-action@v1.0.3
+        env:
+          DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+          APP_NAME: ${{ secrets.PM2_APP_NAME }}
+        with:
+          host: ${{ secrets.HOST }}
+          username: ${{ secrets.USERNAME }}
+          key: ${{ secrets.SSH_KEY }}
+          port: ${{ secrets.SSH_PORT || 22 }}
+          envs: DEPLOY_PATH,APP_NAME
+          script_stop: true
+          script: |
+            set -euo pipefail
 
-    - name: Trigger deploy webhook
-      run: |
-        curl -f -X POST https://baitengfei.com/webhook/deploy \
-          -H "x-deploy-token: ${{ secrets.DEPLOY_WEBHOOK_SECRET }}" \
-          --max-time 30
-        echo "✅ Deploy triggered successfully"
+            APP_NAME="${APP_NAME:-baitengfei}"
+            DEPLOY_PATH="${DEPLOY_PATH:-$HOME/baitengfei}"
+
+            cd "$DEPLOY_PATH"
+            git pull --ff-only origin main
+            npm ci
+            npm run build
+
+            if command -v pm2 >/dev/null 2>&1; then
+              pm2 restart "$APP_NAME" || pm2 start npm --name "$APP_NAME" -- start
+            elif [ -x "$HOME/.npm-global/bin/pm2" ]; then
+              "$HOME/.npm-global/bin/pm2" restart "$APP_NAME" || "$HOME/.npm-global/bin/pm2" start npm --name "$APP_NAME" -- start
+            else
+              npx pm2 restart "$APP_NAME" || npx pm2 start npm --name "$APP_NAME" -- start
+            fi
