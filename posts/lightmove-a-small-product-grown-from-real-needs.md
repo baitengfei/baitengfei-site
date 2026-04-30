@@ -2,6 +2,7 @@
 title: LightMove：一个从真实需求里长出来的小产品
 slug: lightmove-a-small-product-grown-from-real-needs
 tags: 
+    - app
     - app development
     - independent developer
     - fitness
