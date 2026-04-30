@@ -60,6 +60,7 @@ pm2 startup
 - `SSH_PORT` 为空时使用 `22`
 
 如果服务器上的项目路径不是用户 home 目录下的 `baitengfei`，请在 GitHub Secrets 中设置 `DEPLOY_PATH`。
+如果服务器 SSH 不是 22 端口，请设置 `SSH_PORT`。当前 workflow 会优先尝试 SSH 部署；如果 SSH 不可达，会退回到原来的 webhook 部署，避免发布流程完全中断。
 
 ## 日常使用
 
@@ -140,6 +141,12 @@ git push origin main
 # 在本地测试 SSH 连接
 ssh -i /path/to/private-key username@server-ip
 ```
+
+如果 GitHub Actions 日志出现 `dial tcp ...:22: i/o timeout`：
+
+- 检查服务器 SSH 端口是否为 22；如果不是，添加或更新 `SSH_PORT` Secret
+- 检查云服务器安全组/防火墙是否允许 GitHub Actions runner 访问 SSH 端口
+- 若暂时无法开放 SSH，workflow 会自动退回 webhook 部署
 
 ### 3. PM2 相关问题
 

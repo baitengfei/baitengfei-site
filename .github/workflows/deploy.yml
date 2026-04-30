@@ -15,6 +15,8 @@ jobs:
 
     steps:
       - name: Deploy over SSH
+        id: ssh-deploy
+        continue-on-error: true
         uses: appleboy/ssh-action@v1.0.3
         env:
           DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
@@ -44,3 +46,16 @@ jobs:
             else
               npx pm2 restart "$APP_NAME" || npx pm2 start npm --name "$APP_NAME" -- start
             fi
+
+      - name: Fallback to deploy webhook
+        if: steps.ssh-deploy.outcome != 'success'
+        run: |
+          curl -f -X POST https://baitengfei.com/webhook/deploy \
+            -H "x-deploy-token: ${{ secrets.DEPLOY_WEBHOOK_SECRET }}" \
+            --max-time 30
+          echo "SSH deploy failed, webhook fallback triggered"
+
+      - name: Report SSH deploy failure
+        if: steps.ssh-deploy.outcome != 'success'
+        run: |
+          echo "::warning::SSH deploy failed. Check HOST, SSH_PORT, and server firewall/security group settings."
