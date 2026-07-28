@@ -65,7 +65,7 @@ jobs:
           EXPECTED_SHA: ${{ github.sha }}
         run: |
           for attempt in {1..40}; do
-            deployed_sha="$(curl -fsS --max-time 10 https://baitengfei.com/api/version || true)"
+            deployed_sha="$(curl -fsS --max-time 10 https://baitengfei.com/api/version/ || true)"
             deployed_sha="${deployed_sha//$'\r'/}"
             deployed_sha="${deployed_sha//$'\n'/}"
 
