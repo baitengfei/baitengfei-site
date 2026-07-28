@@ -58,4 +58,25 @@ jobs:
       - name: Report SSH deploy failure
         if: steps.ssh-deploy.outcome != 'success'
         run: |
-          echo "::warning::SSH deploy failed. Check HOST, SSH_PORT, and server firewall/security group settings."
+          echo "::warning::SSH deploy was unavailable. The webhook fallback was triggered; deployment verification will determine the final result."
+
+      - name: Verify deployed commit
+        env:
+          EXPECTED_SHA: ${{ github.sha }}
+        run: |
+          for attempt in {1..40}; do
+            deployed_sha="$(curl -fsS --max-time 10 https://baitengfei.com/api/version || true)"
+            deployed_sha="${deployed_sha//$'\r'/}"
+            deployed_sha="${deployed_sha//$'\n'/}"
+
+            if [ "$deployed_sha" = "$EXPECTED_SHA" ]; then
+              echo "Verified deployed commit: $deployed_sha"
+              exit 0
+            fi
+
+            echo "Waiting for deployment (${attempt}/40): expected ${EXPECTED_SHA}, received ${deployed_sha:-unavailable}"
+            sleep 15
+          done
+
+          echo "::error::Deployment did not reach commit ${EXPECTED_SHA} within 10 minutes."
+          exit 1
