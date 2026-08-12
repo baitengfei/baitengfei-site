@@ -11,10 +11,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           {children}
         </main>
 
-        <footer className="h-[120px] p-4 bg-white flex flex-col items-center justify-center">
+        <footer className="site-footer">
           <p>Copyright &copy; baitengfei.com</p>
-          <div className="m-0">
-            <div className="flex items-center space-x-2">
+          <div>
+            <div className="site-footer-links">
               <a
                 href="https://beian.miit.gov.cn"
                 target="_blank"
