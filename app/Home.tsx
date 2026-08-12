@@ -4,6 +4,13 @@ import { getSortedPostsData } from "./lib/posts";
 
 const projects = [
   {
+    name: "Coffee Atlas",
+    description: "通过互动时间轴和世界地图，探索咖啡的传播与冲煮工具演化。",
+    status: "Live · Web",
+    href: "https://coffeeatlas.wiki",
+    image: null,
+  },
+  {
     name: "LightMove",
     description: "用 iPhone 自动记录俯卧撑、深蹲和平板支撑。",
     status: "Available · iOS",
@@ -126,7 +133,14 @@ export default function Home() {
                       height={52}
                     />
                   ) : (
-                    <span>ER</span>
+                    <span>
+                      {project.name
+                        .split(" ")
+                        .map((word) => word[0])
+                        .join("")
+                        .slice(0, 2)
+                        .toUpperCase()}
+                    </span>
                   )}
                 </span>
                 <span className="project-copy">
@@ -171,7 +185,6 @@ export default function Home() {
         </nav>
       </section>
 
-      <p className="home-signoff">Connect the dots.</p>
     </div>
   );
 }
