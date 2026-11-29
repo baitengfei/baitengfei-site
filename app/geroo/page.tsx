@@ -85,7 +85,8 @@ export default function GerooPrivacyPage() {
           请参阅 <a className={linkStyle} href="https://www.apple.com/legal/privacy/szh/">Apple 隐私政策</a>、
           <a className={linkStyle} href="https://support.apple.com/zh-cn/111754">中国大陆 iCloud 说明</a>和
           <a className={linkStyle} href="https://www.icloud.com.cn/gcbd-privacy-policy/">云上贵州隐私政策</a>。
-          我们仅为所列功能使用这些服务，并在适用法律要求时履行关于第三方处理或跨境提供信息的告知和同意义务。
+          我们仅为所列功能使用这些服务，并要求接收格噜个人信息的服务提供方依照适用条款提供与本政策相当的保护。
+          在适用法律要求时，我们会履行关于第三方处理或跨境提供信息的告知和同意义务。
         </p>
         <p>
           配对码有效期为 10 分钟。配对码或指令到期表示其失效，相应记录不会按该有效期自动删除。
@@ -110,7 +111,7 @@ export default function GerooPrivacyPage() {
         </ul>
         <p>
           您和儿童的监护人可以联系 <a className={linkStyle} href={`mailto:${support}`}>{support}</a>，
-          依法请求查阅、复制、更正、补充或删除信息，限制或拒绝处理，撤回同意，或要求解释本政策。
+          依法请求查阅、复制、更正、补充、删除信息，限制或拒绝处理，撤回同意，或要求解释本政策。符合条件时，您也可请求转移个人信息。
           我们会按需核验身份或监护关系，及时处理我们持有的信息，并协助您处理由设备或 iCloud 账户控制的数据。
         </p>
       </section>
@@ -118,7 +119,7 @@ export default function GerooPrivacyPage() {
       <section id="children">
         <h2>儿童个人信息保护规则</h2>
         <p>
-          本节适用于中国大陆不满十四周岁的儿童，以及受其他当地儿童隐私法律保护的用户。
+          本节适用于中国大陆不满十四周岁的儿童、美国不满十三周岁的儿童，以及受其他当地儿童隐私法律保护的用户。
           请父母或其他监护人先阅读本政策，再决定是否允许儿童使用录音复述和远程管理，并由监护人设置家长 PIN、
           开通配对和管理订阅。处理儿童个人信息须按适用法律取得监护人同意。
           监护人可以拒绝开通远程功能或拒绝录音权限，儿童仍可使用无需这些权限的功能。
@@ -135,7 +136,7 @@ export default function GerooPrivacyPage() {
         <h2>本网页与政策更新</h2>
         <p>
           本政策网页属于 baitengfei.com。网站服务器可能处理请求地址、访问时间和 IP 地址等日志，用于提供和保护网站。
-          网站使用 Umami 统计网页访问，例如页面路径、来源及浏览器信息，详情见
+          网站日志按提供服务和排查安全问题所需的期限保留。网站使用 Umami Cloud 统计网页访问，例如页面路径、来源及浏览器信息。服务商及统计数据处理说明见
           <a className={linkStyle} href="https://umami.is/privacy">Umami 隐私政策</a>。
           格噜 App 的录音、屏幕时间和购买数据不会发送给网页统计服务。
         </p>
@@ -207,7 +208,9 @@ export default function GerooPrivacyPage() {
             operator. GCBD operates iCloud in mainland China. See <a className={linkStyle} href="https://www.apple.com/legal/privacy/">Apple&apos;s privacy policy</a>,
             <a className={linkStyle} href="https://support.apple.com/en-ie/111754"> Apple&apos;s mainland China iCloud information</a> and
             <a className={linkStyle} href="https://www.icloud.com.cn/gcbd-privacy-policy/"> GCBD&apos;s privacy policy</a>.
-            Where required by applicable law, we provide additional notice and obtain consent for third-party or cross-border processing.
+            We require service providers receiving Geroo personal information to protect it to a standard equivalent to this policy
+            under the applicable terms. Where required by law, we provide additional notice and obtain consent for third-party
+            or cross-border processing.
           </p>
           <p>
             Local settings remain on the device to apply your time schedule. Pairing codes are valid for ten minutes.
@@ -225,13 +228,14 @@ export default function GerooPrivacyPage() {
             You can revoke permissions in system settings, unpair devices in Geroo, clear in-app diagnostics, or manage your
             subscription in the App Store. Uninstalling Geroo does not delete iCloud data. If Geroo appears in the device&apos;s
             iCloud storage settings, you can use the available controls to manage or delete its iCloud data.
-            See <a className={linkStyle} href="https://support.apple.com/en-us/guide/icloud/mm62d92d6b3e/icloud">Apple&apos;s guide to third-party iCloud app data</a>.
+            See <a className={linkStyle} href="https://support.apple.com/en-ie/guide/icloud/mm62d92d6b3e/icloud">Apple&apos;s guide to third-party iCloud app data</a>.
             If the deletion option is unavailable, contact us for assistance. Copies of diagnostics you already exported or
             sent are handled separately.
           </p>
           <p>
             Email <a className={linkStyle} href={`mailto:${support}`}>{support}</a> to request access, a copy, correction, deletion,
-            restriction, withdrawal of consent, or an explanation of this policy, as applicable. We verify identity or guardianship
+            restriction, withdrawal of consent, or an explanation of this policy, as applicable. You may also request data portability
+            if you qualify. We verify identity or guardianship
             where needed, respond to requests about data we hold, and help you manage data controlled by your device or iCloud account.
           </p>
         </section>
@@ -241,8 +245,8 @@ export default function GerooPrivacyPage() {
           <p>
             Parents or legal guardians should review this policy before deciding whether to enable voice playback and remote
             controls for a child. A guardian should set the PIN, pair devices, and manage the subscription.
-            For children under 14 in mainland China and children protected by other applicable local privacy laws, guardian consent
-            must be obtained where required. Guardians may decline voice permissions or remote pairing and still use features that
+            For children under 14 in mainland China, children under 13 in the United States, and children protected by other
+            applicable local privacy laws, guardian consent must be obtained where required. Guardians may decline voice permissions or remote pairing and still use features that
             do not need those permissions.
           </p>
           <p>
@@ -258,8 +262,9 @@ export default function GerooPrivacyPage() {
           <h3 className="font-semibold">This webpage and policy updates</h3>
           <p>
             This page is hosted on baitengfei.com. Website server logs may include requested URLs, timestamps, and IP addresses
-            to deliver and protect the site. The site uses Umami to measure web visits, including page paths, referrers, and
-            browser information. See <a className={linkStyle} href="https://umami.is/privacy">Umami&apos;s privacy policy</a>.
+            to deliver and protect the site. Logs are retained as needed to provide the site and investigate security issues.
+            The site uses Umami Cloud to measure web visits, including page paths, referrers, and browser information.
+            For the provider&apos;s information practices, see <a className={linkStyle} href="https://umami.is/privacy">Umami&apos;s privacy policy</a>.
             App recordings, Screen Time data, and purchase data are not sent to website analytics.
           </p>
           <p>
