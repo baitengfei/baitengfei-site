@@ -62,13 +62,6 @@ export default function GerooPrivacyPage() {
           Apple App Store 处理付款、续订和退款。格噜通过 StoreKit 读取商品、已验证的交易和有效权益状态，
           用于解锁会员、恢复购买或更新到期状态。开发者不接收银行卡资料，也不把交易凭据发送到自建服务器。
         </p>
-        <h3 className="font-semibold">诊断和技术支持</h3>
-        <p>
-          格噜在设备上保留有限数量的近期诊断，可能包括版本、时间、同步和执行状态、用量摘要、标识及错误信息。
-          应用不会自动向开发者上传这些诊断。您可以在「帮助与诊断」查看、复制或清空应用内的记录。
-          当您主动邮件联系我们时，我们会收到您的邮箱地址、来信和您选择提供的附件或诊断，仅用于处理问题和权利请求。
-          请勿发送 PIN、配对二维码、Apple 账户密码或儿童录音。
-        </p>
       </section>
 
       <section>
@@ -93,7 +86,7 @@ export default function GerooPrivacyPage() {
           配对期间云端保留当前同步状态和最多 100 条近期指令及其回执。
           成功解除配对后，格噜会撤销授权，清除相应的指令、回执和同步快照。
           本机时间设置继续保留。部分设备和配对标识、撤销记录以及最后的唤醒记录仍可能保留在私有 iCloud 数据库中。
-          支持邮件及附件保留至处理完成和必要复核结束，法律要求继续保留的除外。
+          隐私咨询和权利请求相关邮件及附件保留至处理完成和必要复核结束，法律要求继续保留的除外。
         </p>
       </section>
 
@@ -107,7 +100,7 @@ export default function GerooPrivacyPage() {
             可参考 <a className={linkStyle} href="https://support.apple.com/zh-cn/guide/icloud/mm62d92d6b3e/icloud">Apple 的第三方 App iCloud 数据说明</a>。
             如果没有看到可用的删除选项，请邮件联系我们获取协助。
           </li>
-          <li>清空应用内诊断后，已复制、导出或发出的副本需另行处理。您可以在 App Store 管理或取消订阅。</li>
+          <li>您可以在 App Store 管理或取消订阅。</li>
         </ul>
         <p>
           您和儿童的监护人可以联系 <a className={linkStyle} href={`mailto:${support}`}>{support}</a>，
@@ -128,7 +121,7 @@ export default function GerooPrivacyPage() {
           儿童语音只用于设备端当次复述，处理与清理方式见上文。启用远程功能后，只有配对及远程管理所需的
           设备资料、时间设置、汇总时长、休息状态和指令结果等才同步，存放于监护人用于配对的 iCloud 账户的私有数据库。
           监护人可撤回权限、解除配对，或通过上文邮箱查看和申请删除儿童信息、拒绝后续处理。
-          请由监护人代为联系支持，避免提交无关的儿童信息。
+          请由监护人代为发送隐私咨询或权利请求，避免提交无关的儿童信息。
         </p>
       </section>
 
@@ -189,13 +182,6 @@ export default function GerooPrivacyPage() {
             and entitlement status to enable, restore, or update membership. The developer does not receive your payment card
             details or send transaction credentials to a separate developer server.
           </p>
-          <p>
-            <strong>Diagnostics and support.</strong> A limited number of recent diagnostics are stored on the device. These may
-            include app version, timestamps, sync or execution status, usage summaries, identifiers, and errors. You can view,
-            copy, or clear the in-app iPad diagnostics under Help and Diagnostics. The app does not send these records to the
-            developer automatically. If you email support, we receive your address, message, and attachments you choose to share
-            and use them to respond. Please leave out PINs, pairing QR codes, Apple Account passwords, and children&apos;s recordings.
-          </p>
         </section>
 
         <section>
@@ -217,7 +203,7 @@ export default function GerooPrivacyPage() {
             Expiration of a code or command does not automatically delete its record. During pairing, the private database
             holds current sync state and up to 100 recent commands and their results. Unpairing revokes access and clears the
             associated commands, results, and synced snapshots. It leaves local time settings in place. Some device and pairing
-            identifiers, revocation records, and the most recent wake record may remain in iCloud. Support messages and
+            identifiers, revocation records, and the most recent wake record may remain in iCloud. Privacy inquiries and related
             attachments are kept through resolution and any necessary follow-up review, unless a longer period is required by law.
           </p>
         </section>
@@ -225,12 +211,11 @@ export default function GerooPrivacyPage() {
         <section>
           <h3 className="font-semibold">Your choices and rights</h3>
           <p>
-            You can revoke permissions in system settings, unpair devices in Geroo, clear in-app diagnostics, or manage your
-            subscription in the App Store. Uninstalling Geroo does not delete iCloud data. If Geroo appears in the device&apos;s
-            iCloud storage settings, you can use the available controls to manage or delete its iCloud data.
+            You can revoke permissions in system settings, unpair devices in Geroo, or manage your subscription in the App Store.
+            Uninstalling Geroo does not delete iCloud data. If Geroo appears in the device&apos;s iCloud storage settings,
+            you can use the available controls to manage or delete its iCloud data.
             See <a className={linkStyle} href="https://support.apple.com/en-ie/guide/icloud/mm62d92d6b3e/icloud">Apple&apos;s guide to third-party iCloud app data</a>.
-            If the deletion option is unavailable, contact us for assistance. Copies of diagnostics you already exported or
-            sent are handled separately.
+            If the deletion option is unavailable, contact us for assistance.
           </p>
           <p>
             Email <a className={linkStyle} href={`mailto:${support}`}>{support}</a> to request access, a copy, correction, deletion,
@@ -254,7 +239,8 @@ export default function GerooPrivacyPage() {
             the pairing and device details, settings, usage totals, break status, and command results needed for those controls
             to the private database of the iCloud account used for pairing. Guardians can revoke permissions, unpair the
             devices, review or request deletion of their child&apos;s data, and refuse further processing using the controls and
-            contact details above. Guardians should contact support on behalf of a child and share only necessary information.
+            contact details above. Guardians should submit privacy inquiries or requests on behalf of a child and share only
+            necessary information.
           </p>
         </section>
 
