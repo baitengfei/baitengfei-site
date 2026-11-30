@@ -119,19 +119,6 @@ export default function GerooPrivacyPage() {
         </p>
       </section>
 
-      <section>
-        <h2>本网页与政策更新</h2>
-        <p>
-          本政策网页属于 baitengfei.com。网站服务器可能处理请求地址、访问时间和 IP 地址等日志，用于提供和保护网站。
-          网站日志按提供服务和排查安全问题所需的期限保留。网站使用 Umami Cloud 统计网页访问，例如页面路径、来源及浏览器信息。服务商及统计数据处理说明见
-          <a className={linkStyle} href="https://umami.is/privacy">Umami 隐私政策</a>。
-          格噜 App 的录音、屏幕时间和购买数据不会发送给网页统计服务。
-        </p>
-        <p>
-          政策更新会在本页注明。对个人信息处理有重大影响的变更，我们会按适用法律另行告知，并在法律要求时重新取得同意。
-        </p>
-      </section>
-
       <div id="english" lang="en" className="mt-12 border-t border-gray-300 pt-6">
         <header>
           <h2>Geroo Privacy Policy</h2>
@@ -228,21 +215,6 @@ export default function GerooPrivacyPage() {
             the pairing and device details, settings, usage totals, break status, and command results needed for those controls
             to the private database of the iCloud account used for pairing. Guardians can revoke permissions or unpair devices to
             stop the associated features and manage the related data using the device and iCloud controls described above.
-          </p>
-        </section>
-
-        <section>
-          <h3 className="font-semibold">This webpage and policy updates</h3>
-          <p>
-            This page is hosted on baitengfei.com. Website server logs may include requested URLs, timestamps, and IP addresses
-            to deliver and protect the site. Logs are retained as needed to provide the site and investigate security issues.
-            The site uses Umami Cloud to measure web visits, including page paths, referrers, and browser information.
-            For the provider&apos;s information practices, see <a className={linkStyle} href="https://umami.is/privacy">Umami&apos;s privacy policy</a>.
-            App recordings, Screen Time data, and purchase data are not sent to website analytics.
-          </p>
-          <p>
-            We will post updates here and give separate notice and obtain renewed consent for material changes when applicable
-            law requires it.
           </p>
         </section>
       </div>
