@@ -22,7 +22,7 @@ export default function GerooPrivacyPage() {
         <h2>适用范围与联系方式</h2>
         <p>
           本政策适用于白腾飞提供的格噜（Geroo）iPhone 和 iPad 应用。个人信息处理者和儿童个人信息保护联系人为白腾飞。
-          如需咨询、投诉或行使隐私权利，请邮件联系 <a className={linkStyle} href={`mailto:${support}`}>{support}</a>。
+          如有隐私疑问或投诉，请邮件联系 <a className={linkStyle} href={`mailto:${support}`}>{support}</a>。
           格噜无需注册独立账号，也不会索取您的 Apple 账户密码。
         </p>
       </section>
@@ -67,7 +67,8 @@ export default function GerooPrivacyPage() {
       <section>
         <h2>存储、共享和保留</h2>
         <p>
-          本机配置和运行状态保存在设备上，用于持续执行您设定的时间计划。
+          本机配置和运行状态保存在设备上，用于持续执行您设定的时间计划。启用远程功能时，相关同步记录存放在您的 iCloud 私有数据库中。
+          开发者不另行保存这些 App 数据的副本，无法代您查阅或删除设备或 iCloud 中的数据。
           格噜使用系统权限、设备钥匙串、配对凭据和 iCloud 私有数据库来限制相应数据的访问。
           App 未集成广告、行为分析或跨应用跟踪 SDK。我们不出售个人信息，也不将上述应用数据用于定向广告。
         </p>
@@ -86,27 +87,21 @@ export default function GerooPrivacyPage() {
           配对期间云端保留当前同步状态和最多 100 条近期指令及其回执。
           成功解除配对后，格噜会撤销授权，清除相应的指令、回执和同步快照。
           本机时间设置继续保留。部分设备和配对标识、撤销记录以及最后的唤醒记录仍可能保留在私有 iCloud 数据库中。
-          隐私咨询和权利请求相关邮件及附件保留至处理完成和必要复核结束，法律要求继续保留的除外。
+          隐私咨询邮件及您主动提供的附件保留至处理完成和必要复核结束，法律要求继续保留的除外。
         </p>
       </section>
 
       <section>
-        <h2>您的选择与权利</h2>
+        <h2>您的选择与数据管理</h2>
         <ul className="pl-5">
           <li>您可以在 iPhone 或 iPad 的系统设置中撤回麦克风、语音识别、相机、通知或屏幕使用时间权限。撤回后，相应功能可能不可用。</li>
           <li>
             停用远程管理时，请在格噜内解除配对并撤销权限。删除应用不会同时删除 iCloud 数据。
             如果 iCloud 储存空间中列出了格噜，可使用系统提供的选项管理或删除相应数据。
             可参考 <a className={linkStyle} href="https://support.apple.com/zh-cn/guide/icloud/mm62d92d6b3e/icloud">Apple 的第三方 App iCloud 数据说明</a>。
-            如果没有看到可用的删除选项，请邮件联系我们获取协助。
           </li>
           <li>您可以在 App Store 管理或取消订阅。</li>
         </ul>
-        <p>
-          您和儿童的监护人可以联系 <a className={linkStyle} href={`mailto:${support}`}>{support}</a>，
-          依法请求查阅、复制、更正、补充、删除信息，限制或拒绝处理，撤回同意，或要求解释本政策。符合条件时，您也可请求转移个人信息。
-          我们会按需核验身份或监护关系，及时处理我们持有的信息，并协助您处理由设备或 iCloud 账户控制的数据。
-        </p>
       </section>
 
       <section id="children">
@@ -120,8 +115,7 @@ export default function GerooPrivacyPage() {
         <p>
           儿童语音只用于设备端当次复述，处理与清理方式见上文。启用远程功能后，只有配对及远程管理所需的
           设备资料、时间设置、汇总时长、休息状态和指令结果等才同步，存放于监护人用于配对的 iCloud 账户的私有数据库。
-          监护人可撤回权限、解除配对，或通过上文邮箱查看和申请删除儿童信息、拒绝后续处理。
-          请由监护人代为发送隐私咨询或权利请求，避免提交无关的儿童信息。
+          监护人可以撤回权限或解除配对来停止相应功能，并按上文说明在设备和 iCloud 中管理相关数据。
         </p>
       </section>
 
@@ -147,8 +141,8 @@ export default function GerooPrivacyPage() {
         <section>
           <h3 className="font-semibold">Scope and contact</h3>
           <p>
-            This policy covers the Geroo app for iPhone and iPad, operated by Tengfei Bai. For privacy requests, complaints,
-            or questions about children&apos;s data, email <a className={linkStyle} href={`mailto:${support}`}>{support}</a>.
+            This policy covers the Geroo app for iPhone and iPad, operated by Tengfei Bai. For privacy questions or complaints, including those about
+            children&apos;s data, email <a className={linkStyle} href={`mailto:${support}`}>{support}</a>.
             Geroo does not require a separate account or ask for your Apple Account password.
           </p>
         </section>
@@ -199,7 +193,9 @@ export default function GerooPrivacyPage() {
             or cross-border processing.
           </p>
           <p>
-            Local settings remain on the device to apply your time schedule. Pairing codes are valid for ten minutes.
+            Local settings remain on the device to apply your time schedule. If you enable remote controls, the associated sync
+            records are stored in your private iCloud database. The developer does not keep a separate copy of this app data
+            and cannot access or delete the data in your device or iCloud account on your behalf. Pairing codes are valid for ten minutes.
             Expiration of a code or command does not automatically delete its record. During pairing, the private database
             holds current sync state and up to 100 recent commands and their results. Unpairing revokes access and clears the
             associated commands, results, and synced snapshots. It leaves local time settings in place. Some device and pairing
@@ -209,19 +205,12 @@ export default function GerooPrivacyPage() {
         </section>
 
         <section>
-          <h3 className="font-semibold">Your choices and rights</h3>
+          <h3 className="font-semibold">Your choices and data controls</h3>
           <p>
             You can revoke permissions in system settings, unpair devices in Geroo, or manage your subscription in the App Store.
             Uninstalling Geroo does not delete iCloud data. If Geroo appears in the device&apos;s iCloud storage settings,
             you can use the available controls to manage or delete its iCloud data.
             See <a className={linkStyle} href="https://support.apple.com/en-ie/guide/icloud/mm62d92d6b3e/icloud">Apple&apos;s guide to third-party iCloud app data</a>.
-            If the deletion option is unavailable, contact us for assistance.
-          </p>
-          <p>
-            Email <a className={linkStyle} href={`mailto:${support}`}>{support}</a> to request access, a copy, correction, deletion,
-            restriction, withdrawal of consent, or an explanation of this policy, as applicable. You may also request data portability
-            if you qualify. We verify identity or guardianship
-            where needed, respond to requests about data we hold, and help you manage data controlled by your device or iCloud account.
           </p>
         </section>
 
@@ -237,10 +226,8 @@ export default function GerooPrivacyPage() {
           <p>
             Voice is processed for the current interaction on the device. When remote controls are enabled, Geroo syncs only
             the pairing and device details, settings, usage totals, break status, and command results needed for those controls
-            to the private database of the iCloud account used for pairing. Guardians can revoke permissions, unpair the
-            devices, review or request deletion of their child&apos;s data, and refuse further processing using the controls and
-            contact details above. Guardians should submit privacy inquiries or requests on behalf of a child and share only
-            necessary information.
+            to the private database of the iCloud account used for pairing. Guardians can revoke permissions or unpair devices to
+            stop the associated features and manage the related data using the device and iCloud controls described above.
           </p>
         </section>
 
