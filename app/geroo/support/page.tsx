@@ -19,7 +19,7 @@ export default function GerooSupportPage() {
     <article className="break-words pb-10">
       <header>
         <nav aria-label="格噜页面" className="flex flex-wrap gap-x-5 gap-y-2 pb-6 text-sm">
-          <Link href="/geroo/app/" className={linkStyle}>格噜介绍</Link>
+          <Link href="/products/geroo/" className={linkStyle}>格噜介绍</Link>
           <Link href="/geroo/" className={linkStyle}>隐私政策</Link>
           <a href="#english" className={linkStyle} lang="en">English</a>
         </nav>

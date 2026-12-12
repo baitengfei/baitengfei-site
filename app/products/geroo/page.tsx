@@ -9,11 +9,11 @@ const description =
 export const metadata: Metadata = {
   title,
   description,
-  alternates: { canonical: "/geroo/app/" },
+  alternates: { canonical: "/products/geroo/" },
   openGraph: {
     title,
     description,
-    url: "/geroo/app/",
+    url: "/products/geroo/",
     images: [{ url: "/images/geroo/ipad-room.jpg", width: 1440, height: 1080 }],
   },
   twitter: { card: "summary_large_image", title, description, images: ["/images/geroo/ipad-room.jpg"] },
@@ -26,6 +26,7 @@ export default function GerooProductPage() {
     <article className="!max-w-[860px] break-words pb-12 text-stone-900">
       <header>
         <nav aria-label="格噜页面" className="flex flex-wrap items-center gap-x-6 gap-y-2 pb-9">
+          <Link href="/products/" className={linkStyle}>我的产品</Link>
           <Link href="/geroo/support/" className={linkStyle}>技术支持</Link>
           <Link href="/geroo/" className={linkStyle}>隐私政策</Link>
           <a href="#english" className={linkStyle} lang="en">English</a>

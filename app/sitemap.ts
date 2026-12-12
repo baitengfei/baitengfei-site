@@ -25,12 +25,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
-      url: `${baseUrl}/my-products/`,
+      url: `${baseUrl}/products/`,
       lastModified: new Date(),
       changeFrequency: 'monthly' as const,
       priority: 0.7,
     },
-
+    {
+      url: `${baseUrl}/products/geroo/`,
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    },
   ]
 
   // 动态博客文章页面

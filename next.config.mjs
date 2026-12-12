@@ -4,6 +4,13 @@
 const nextConfig = {
   trailingSlash: true,
 
+  async redirects() {
+    return [
+      { source: "/my-products/", destination: "/products/", permanent: true },
+      { source: "/geroo/app/", destination: "/products/geroo/", permanent: true },
+    ];
+  },
+
   // 图片优化
   images: {
     formats: ["image/avif", "image/webp"],

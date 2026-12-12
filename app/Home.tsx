@@ -107,7 +107,7 @@ export default function Home() {
       <section className="home-section" aria-labelledby="projects-heading">
         <div className="home-section-heading">
           <h2 id="projects-heading">Projects</h2>
-          <Link href="/my-products" className="home-more-link">
+          <Link href="/products/" className="home-more-link">
             More projects <span aria-hidden="true">↗</span>
           </Link>
         </div>

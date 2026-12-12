@@ -24,7 +24,7 @@ baitengfei/
 │   │   └── BlogPosts.tsx  # 博客列表组件
 │   ├── components/        # 可复用组件
 │   ├── lib/               # 工具函数
-│   └── my-products/       # 我的产品页面
+│   └── products/          # 我的产品页面
 ├── posts/                 # Markdown 文章目录
 ├── public/                # 静态资源
 ├── .github/workflows/     # GitHub Actions 配置
